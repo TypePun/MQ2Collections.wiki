@@ -6,6 +6,8 @@ A [stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type)) is a last-in
 ## Declaring a stack
 `/declare s stack`
 
+The type name is case sensitive. That is, `stack` will work, but `Stack`, `STACK` or any other permutation will not create the type.
+
 ## Methods
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
