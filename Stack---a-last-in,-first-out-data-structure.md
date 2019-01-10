@@ -30,6 +30,7 @@ Sub StackTest
     | (Popped) in reverse order. That is, Pushing A, B, C, D, E
     | and then Popping them will return E, D, C, D, A.
 
+    /echo 'Pushing items onto the Stack.'
     /if (!${s.Push[A]}) {
     	/echo 'Stack Push of A failed.'
 	/endmacro
