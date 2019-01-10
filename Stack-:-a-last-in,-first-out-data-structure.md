@@ -1,5 +1,5 @@
 # Stack
-A [stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type)) is a last-in, first-out data structure.
+A [stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type)) is a last-in, first-out data structure. Items inserted (`Push`ed) are placed on the 'top' of the queue. Items removed (`Pop`ped) are also removed from the 'top'.
 
 ***
 
