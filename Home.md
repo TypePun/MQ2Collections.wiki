@@ -7,7 +7,7 @@ MQ2Collections is a Macroquest2 ([MQ2](http://macroquest2.com)) plugin. The plug
 My motivation in writing this plugin was to expose more powerful and natural data structuring tools to script writers. With these tools, script writers will be able to express solutions that solve the problem they want to solve rather than organizing data and building data structures.
 
 ### What types are available?
-The current release makes available the following data structures: the stack, set, list, queue and map. Iterators over the set, list map are also provided. For those familiar with the [C++ Standard Template Library (STL)](https://en.wikipedia.org/wiki/Standard_Template_Library), the types and their semantics should seem natural. If they do not, please let me know.
+The current release makes available the following data structures: the stack, set, list, queue and map. Iterators over the set, list and map are also provided. For those familiar with the [C++ Standard Template Library (STL)](https://en.wikipedia.org/wiki/Standard_Template_Library), the types and their semantics should seem natural. If they do not, please let me know.
 
 ### Limitations
 At present, the collections hold strings. That is, if you want to store an integer, floating point value or an object, you have to first convert it (or serialize it) as a string.
