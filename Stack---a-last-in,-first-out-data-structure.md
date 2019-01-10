@@ -24,6 +24,9 @@ Sub StackTest
     /echo 'Stack is Empty: ${s.IsEmpty}'
     
     | Push entries on the stack and pop them off.
+    | Note: entries are inserted (Pushed) in and removed
+    | (Popped) in reverse order. That is, Pushing A, B, C, D, E
+    | and then Popping them will return E, D, C, D, A.
 
     /if (!${s.Push[A]}) {
     	/echo 'Stack Push of A failed.'
