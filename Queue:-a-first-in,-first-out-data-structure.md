@@ -1,5 +1,5 @@
 # Queue
-A [queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)) is a first-in, first-out data structure.
+A [queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)) is a first-in, first-out data structure. Items `Push`ed are inserted at the rear, or 'tail' of the queue. Items removed, or `Pop`ped are taken from the 'front' of the queue.
 
 ***
 
