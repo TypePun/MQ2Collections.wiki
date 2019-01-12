@@ -15,7 +15,7 @@ Count | None | Int | Number of items added to the map.
 Clear | None | Bool | Removes all items from the map.
 Contains | String | Bool | True is returned if the item is in the map.
 Add | String,String | Bool | True is returned if the item was added to the map. If the first string, called the 'key' is already in the map, the second string, called the 'value' will be replaced.
-Remove | String | Bool | True is returned if the item was removed from the map.
+Remove | String | Bool | True is returned if the 'key' matching string was removed from the map.
 First | None | MapIterator | A MapIterator is returned on the map where the current element under the iterator is the first element in the map if the map has elements or an empty iterator if the map is empty.
 Find | String | MapIterator | A MapIterator is returned on the map where the current element under the iterator is the item if the item is in the map and an empty iterator if it is not.
 
