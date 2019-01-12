@@ -129,7 +129,7 @@ Sub SetTest
     	/echo 'Set should not contain B!'
 	/endmacro
     } else {
-    	/echo 'Set does not should contain B.'
+    	/echo 'Set does not contain B.'
     }
     
     /echo 'Ending Set Test'
