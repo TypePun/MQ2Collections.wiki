@@ -13,7 +13,7 @@ Name | Arguments | Returns | Comments
 --- | --- | --- | ---
 Count | None | Int | Number of items added to the set.
 Clear | None | Bool | Removes all items from the set.
-Contains | String | Bool | True is returned is the item is in the set.
+Contains | String | Bool | True is returned if the item is in the set.
 Add | String | Bool | True is returned if the item was added to the set.
 Remove | String | Bool | True is returned if the item was removed from the set.
 First | None | SetIterator | A SetIterator is returned on the set where the current element under the iterator is the first element in the set if the set has elements or an empty iterator if the set is empty.
@@ -105,6 +105,19 @@ Sub SetTest
     } else {
     	/echo 'Set does not contain E.'
     }
+
+    | Try and Add an element more than once.    
+    /if (!${s.Add[B]}) {
+    	/echo 'Set Add of B failed.'
+	/endmacro
+    }
+
+    | Adding the same item should not modify the set.
+    /varset count ${s.Count}
+    /if (${count} != 3) {
+    	/echo 'Set count is: ${count} and should be 3.'
+	/endmacro
+    }
     
     | Clear the set. The count should be zero and it
     | should not contain any elements.
@@ -124,6 +137,4 @@ Sub SetTest
     /return
 ```
 ## Notes
-* `Pop` decreases `Count` by 1 unless `IsEmpty` is true.
-* `Push` increases `Count` by 1. `IsEmpty` will never be true after calling `Push`.
-* `Peek` retrieves the oldest element `Push`ed onto the queue. `Count` is not modified by calling `Peek`.
+None.
