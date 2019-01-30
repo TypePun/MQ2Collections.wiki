@@ -11,6 +11,24 @@ The type name is case sensitive. That is, `list` will work, but `List`, `LIST` o
 ## Methods
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
+Count| | |
+Clear| | |
+Contains| | |
+Splice| | |
+Index| | |
+Item| | |
+Insert| | |
+Sort| | |
+Reverse| | |
+Append| | |
+Remove| | |
+Erase| | |
+Replace| | |
+First| | |
+Find| | |
+Head| | |
+Tail| | |
+CountOf| | |
 
 ## Example usage
 ```
