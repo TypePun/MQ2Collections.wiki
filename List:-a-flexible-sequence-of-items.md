@@ -11,17 +11,19 @@ The type name is case sensitive. That is, `list` will work, but `List`, `LIST` o
 ## Methods
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
-Count| | |
-Clear| | |
-Contains| | |
-Splice| | |
-Index| | |
-Item| | |
-Insert| | |
-Sort| | |
-Reverse| | |
-Append| | |
-Remove| | |
+Count | None | Integer | Number of items in the list.
+Clear | None | Bool | Always returns true.
+Contains | String | Bool | True if at least one instance of string is contained in the list and false otherwise.
+Splice | None | List | Returns a copy of the original list.
+Splice | Integer | List | Returns a copy of the original list from the indicated position to the end of the list.
+Splice | Integer,Integer | List | Returns a copy of the original list from the position specified by the first argument for an indicated number of elements.
+Index | String | Integer | Returns the ordinal position of String in the List or -1 if String can not be found.
+Item | Integer | String | Returns the string at the indicated position in the list.
+Insert | Integer,_Sequence_ | Bool | Insert a sequence of comma delimited strings into the source list before the ordinal indicated by Integer. True is returned if the sequence could be inserted and false otherwise.
+Sort | None | True | Lexicographically orders the items. The source list is modified in place.
+Reverse | None | True | Reorder the list in such a way that the 0'th item is swapped with the `Count` -1th item, the item with ordinal 1 with the `Count` -2th item, etc.
+Append | _Sequence_ | True | Insert a sequence of comma delimited strings onto the tail of the list. 
+Remove | | |
 Erase| | |
 Replace| | |
 First| | |
@@ -34,3 +36,11 @@ CountOf| | |
 ```
 ```
 ## Notes
+* `Splice` returns an empty list if any arguments are invalid.
+* `Splice` positions assume an origin ordinal of zero. That is, the first position in the list has position zero and the last position is `Count` - 1.
+* `Splice` truncates the returned list if the number of element specified is longer than the input list.
+* `Index` will return -1 if `Contains` return false.
+* `Item` positions assume an origin ordinal of zero. If `Item` is supplied an argument outside of the range 0 .. `Count` -1, false will be returned.
+* `Insert` will return false if a null sequence of the form 'position,' is inserted.
+* `Insert` with a position of zero will insert the sequence before the current head of the list.
+* `Insert` with a position equal to `Count` will be treated as an `Append`.
