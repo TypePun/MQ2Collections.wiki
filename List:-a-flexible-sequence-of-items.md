@@ -24,7 +24,7 @@ Sort | None | True | Lexicographically orders the items. The source list is modi
 Reverse | None | True | Reorder the list in such a way that the 0'th item is swapped with the `Count` -1th item, the item with ordinal 1 with the `Count` -2th item, etc.
 Append | _Sequence_ | True | Insert a sequence of comma delimited strings onto the tail of the list. 
 Remove | String | Integer | Remove string from the input list. Return a count of how many times the item was removed.
-Erase| | |
+Erase |Integer | Bool | Remove an item from the input list by position. Return true if the item was removed or false if not.
 Replace| | |
 First| | |
 Find| | |
@@ -44,3 +44,4 @@ CountOf| | |
 * `Insert` will return false if a null sequence of the form 'position,' is inserted.
 * `Insert` with a position of zero will insert the sequence before the current head of the list.
 * `Insert` with a position equal to `Count` will be treated as an `Append`.
+* `Erase` positions assume an origin ordinal of zero. If `Erase` is supplied an argument outside of the range 0 .. `Count` -1, false will be returned.
