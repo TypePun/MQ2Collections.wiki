@@ -11,7 +11,7 @@ The type name is case sensitive. That is, `queue` will work, but `Queue`, `QUEUE
 ## Methods
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
-Count | None | Int | Number of items inserted onto the queue.
+Count | None | Integer | Number of items inserted onto the queue.
 Push | String | True if the item was pushed successfully. |
 Pop | None | String | False is returned if IsEmpty is true.
 IsEmpty | None | Bool | True if Count = 0, False otherwise.
