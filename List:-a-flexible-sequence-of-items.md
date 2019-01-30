@@ -37,11 +37,11 @@ CountOf | String | Integer | Return a count of the number of times string occurs
 ```
 ## Notes
 * `Splice` returns an empty list if any arguments are invalid.
-* `Splice` positions assume an origin ordinal of zero. That is, the first position in the list has position zero and the last position is `Count` - 1.
+* `Splice` assumes an origin ordinal of zero. That is, the first position in the list has position zero and the last position is `Count` - 1.
 * `Splice` truncates the returned list if the number of element specified is longer than the input list.
 * `Index` will return -1 if `Contains` return false.
-* `Item` positions assume an origin ordinal of zero. If `Item` is supplied an argument outside of the range 0 .. `Count` -1, false will be returned.
+* `Item` assume an origin ordinal of zero. If `Item` is supplied an argument outside of the range 0 .. `Count` -1, false will be returned.
 * `Insert` will return false if a null sequence of the form 'position,' is inserted.
 * `Insert` with a position of zero will insert the sequence before the current head of the list.
 * `Insert` with a position equal to `Count` will be treated as an `Append`.
-* `Erase` positions assume an origin ordinal of zero. If `Erase` is supplied an argument outside of the range 0 .. `Count` -1, false will be returned.
+* `Erase` assume an origin ordinal of zero. If `Erase` is supplied an argument outside of the range 0 .. `Count` -1, false will be returned.
