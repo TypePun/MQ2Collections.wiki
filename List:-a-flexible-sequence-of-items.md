@@ -23,7 +23,7 @@ Insert | Integer,_Sequence_ | Bool | Insert a sequence of comma delimited string
 Sort | None | True | Lexicographically orders the items. The source list is modified in place.
 Reverse | None | True | Reorder the list in such a way that the 0'th item is swapped with the `Count` -1th item, the item with ordinal 1 with the `Count` -2th item, etc.
 Append | _Sequence_ | True | Insert a sequence of comma delimited strings onto the tail of the list. 
-Remove | | |
+Remove | String | Integer | Remove string from the input list. Return a count of how many times the item was removed.
 Erase| | |
 Replace| | |
 First| | |
