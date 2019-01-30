@@ -11,7 +11,7 @@ The type name is case sensitive. That is, `set` will work, but `Set`, `SET` or a
 ## Methods
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
-Count | None | Int | Number of items added to the set.
+Count | None | Integer | Number of items added to the set.
 Clear | None | Bool | Removes all items from the set.
 Contains | String | Bool | True is returned if the item is in the set.
 Add | String | Bool | True is returned if the item was added to the set.
