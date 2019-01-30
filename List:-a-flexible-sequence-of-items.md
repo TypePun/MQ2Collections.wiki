@@ -25,12 +25,12 @@ Reverse | None | True | Reorder the list in such a way that the 0'th item is swa
 Append | _Sequence_ | True | Insert a sequence of comma delimited strings onto the tail of the list. 
 Remove | String | Integer | Remove string from the input list. Return a count of how many times the item was removed.
 Erase |Integer | Bool | Remove an item from the input list by position. Return true if the item was removed or false if not.
-Replace| | |
-First| | |
-Find| | |
-Head| | |
-Tail| | |
-CountOf| | |
+Replace | String,String | Integer | Replaces the first string with the second string in the input list. A count of the number of times the replacement was performed is returned.
+First | None | ListIterator | A ListIterator is returned on the list where the current element under the iterator is the `Head` of the list if the list has elements or an empty iterator if the list is empty.
+Find | String | ListIterator | A ListIterator is returned on the list where the current element under the iterator is the first item with a value equal to string if string is in the list and an empty iterator if it is not.
+Head | None | String | Remove and return the current item described at position 0 in the list. False is returned if the list is empty.
+Tail | None | String | Remove and return the current item described by position `Count` -1 in the list. False is returned if the list is empty.
+CountOf | String | Integer | Return a count of the number of times string occurs in the list.
 
 ## Example usage
 ```
