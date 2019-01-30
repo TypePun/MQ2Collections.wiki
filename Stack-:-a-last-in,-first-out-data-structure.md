@@ -11,7 +11,7 @@ The type name is case sensitive. That is, `stack` will work, but `Stack`, `STACK
 ## Methods
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
-Count | None | Int | Number of items inserted onto the stack.
+Count | None | Integer | Number of items inserted onto the stack.
 Push | String | True if the item was pushed successfully. |
 Pop | None | String | False is returned if IsEmpty is true.
 IsEmpty | None | Bool | True if Count = 0, False otherwise.
