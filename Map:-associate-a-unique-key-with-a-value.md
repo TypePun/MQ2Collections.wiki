@@ -11,7 +11,7 @@ The type name is case sensitive. That is, `map` will work, but `Map`, `MAP` or a
 ## Methods
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
-Count | None | Int | Number of items added to the map.
+Count | None | Integer | Number of items added to the map.
 Clear | None | Bool | Removes all items from the map.
 Contains | String | Bool | True is returned if the item is in the map.
 Add | String,String | Bool | True is returned if the item was added to the map. If the first string, called the 'key' is already in the map, the second string, called the 'value' will be replaced.
