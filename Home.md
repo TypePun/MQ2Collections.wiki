@@ -1,7 +1,7 @@
 ## Welcome to the MQ2Collections wiki!
 
 ### What is this?
-MQ2Collections is a Macroquest2 ([MQ2](http://macroquest2.com)) plugin. The plugin creates a number of collection types for MQ2 scripts. Out of the box MQ2 supports one collection: the array. Macroquest2 [arrays](https://www.macroquest2.com/includes/wassup/manual.php#refarray) are frequently used in scripts to model lists, sets and other more natural data structures. When used in this way, the underlying intent can be lost to the reader.
+MQ2Collections is a Macroquest2 ([MQ2](http://macroquest2.com)) plugin. The plugin creates a number of collection types for MQ2 scripts. Out of the box MQ2 supports one collection: the [array](https://www.macroquest2.com/includes/wassup/manual.php#refarray). Collection types enable script writers to use data structures that more naturally pair with the algorithm they are implementing. For example, if a script writer is implementing a first-in first-out structure for casting buffs, then a queue would be an appropriate structure. On the other hand, if he or she is maintaining a set of IDs representing mobs pulled to camp, then a set would be the natural mechanism.
 
 ### Why did I write it?
 My motivation in writing this plugin was to expose more powerful and natural data structuring tools to script writers. With these tools, script writers will be able to express solutions that solve the problem they want to solve rather than organizing data and building data structures.
