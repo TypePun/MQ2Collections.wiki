@@ -204,7 +204,7 @@ Sub ListTest
         /endmacro
     }
 
-    | Splice using wo arguments.
+    | Splice using two arguments.
     /vardata splice l.Splice[1, 2]
     /if (${splice.Count} == 2) {
         /echo 'Splice[1, 2] has length ${splice.Count}.'
