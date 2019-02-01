@@ -31,92 +31,94 @@ Sub SetTest
     /echo 'Adding items to the set.
 
     /if (!${s.Add[A]}) {
-    	/echo 'Set Add of A failed.'
-	/endmacro
+        /echo 'Set Add of A failed.'
+        /endmacro
     }
     /if (!${s.Add[B]}) {
-    	/echo 'Set Add of B failed.'
-	/endmacro
+        /echo 'Set Add of B failed.'
+        /endmacro
     }
     /if (!${s.Add[C]}) {
-    	/echo 'Set Add of C failed.'    
-	/endmacro
+        /echo 'Set Add of C failed.'    
+        /endmacro
     }
     /if (!${s.Add[D]}) {
-    	/echo 'Set Add of D failed.'
-	/endmacro
+        /echo 'Set Add of D failed.'
+        /endmacro
     }
     /if (!${s.Add[E]}) {
-    	/echo 'Set Add of E failed.'    
-	/endmacro
+        /echo 'Set Add of E failed.'    
+        /endmacro
     }
 
     /declare count int
     /varset count ${s.Count}
     /if (${count} != 5) {
-    	/echo 'Set count is: ${count} and should be 5.'
-	/endmacro
+        /echo 'Set count is: ${count} and should be 5.'
+        /endmacro
     }
 
     | Now remove A and E.
     /if (!${s.Remove[A]}) {
-    	/echo 'Remove of A failed.'
+        /echo 'Remove of A failed.'
+        /endmacro
     }
     /if (!${s.Remove[E]}) {
-    	/echo 'Remove of E failed.'
+        /echo 'Remove of E failed.'
+        /endmacro
     }
     
     /varset count ${s.Count}
     /if (${count} != 3) {
-    	/echo 'Set count is: ${count} and should be 3.'
-	/endmacro
+        /echo 'Set count is: ${count} and should be 3.'
+        /endmacro
     }
 
     | Verify that the set contains B, C and D.
     /if (${s.Contains[B]}) {
-    	/echo 'Set Contains B.'
+        /echo 'Set Contains B.'
     } else {
-    	/echo 'Set does not contain B.'
-	/endmacro
+        /echo 'Set does not contain B.'
+        /endmacro
     }
     /if (${s.Contains[C]}) {
-    	/echo 'Set Contains C.'
+        /echo 'Set Contains C.'
     } else {
-    	/echo 'Set does not contain C.'
-	/endmacro
+        /echo 'Set does not contain C.'
+        /endmacro
     }
     /if (${s.Contains[D]}) {
-    	/echo 'Set Contains D.'
+        /echo 'Set Contains D.'
     } else {
-    	/echo 'Set does not contain D.'
-	/endmacro
+        /echo 'Set does not contain D.'
+        /endmacro
     }
 
     | And verify it does NOT contain A and E.
     /if (${s.Contains[A]}) {
-    	/echo 'Set should not contain A!'
-	/endmacro
+        /echo 'Set should not contain A!'
+        /endmacro
     } else {
-    	/echo 'Set does not contain A.'
+        /echo 'Set does not contain A.'
     }
     /if (${s.Contains[E]}) {
-    	/echo 'Set should not contain E!'
-	/endmacro
+        /echo 'Set should not contain E!'
+        /endmacro
     } else {
-    	/echo 'Set does not contain E.'
+        /echo 'Set does not contain E.'
     }
 
     | Try and Add an element more than once.    
     /if (!${s.Add[B]}) {
-    	/echo 'Set Add of B failed.'
-	/endmacro
+        /echo 'Set Add of B failed.'
+        /endmacro
     }
 
     | Adding the same item should not modify the set.
     /varset count ${s.Count}
     /if (${count} != 3) {
-    	/echo 'Set count is: ${count} and should be 3.'
-	/endmacro
+        /echo 'Set count is: ${count} and should be 3.'
+        /endmacro
     }
     
     | Clear the set. The count should be zero and it
@@ -126,10 +128,10 @@ Sub SetTest
     
     | And verify it does NOT contain B.
     /if (${s.Contains[B]}) {
-    	/echo 'Set should not contain B!'
-	/endmacro
+        /echo 'Set should not contain B!'
+        /endmacro
     } else {
-    	/echo 'Set does not contain B.'
+        /echo 'Set does not contain B.'
     }
     
     /echo 'Ending Set Test'
