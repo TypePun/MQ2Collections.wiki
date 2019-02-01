@@ -20,6 +20,95 @@ Value | None | String | Returns the element of the list under the iterator.
 
 ## Example usage
 ```
+Sub ListIteratorTest
+    /declare l list
+
+    /echo 'Starting List Iterator Test'
+    /echo 'Count of entries in List: ${l.Count}'
+
+    | Add entries to the list.
+    /echo 'Adding items to the list.
+
+    /if (!${l.Append[One,Two,Three,Four,Five]}) {
+        /echo 'List append failed.'
+        /endmacro
+    }
+
+    /declare count int
+    /varset count ${l.Count}
+    /if (${count} != 5) {
+        /echo 'List count is: ${count} and should be 5.'
+        /endmacro
+    }
+
+    /echo 'Acquire an iterator to the start of the list.'
+
+    | Get an iterator to the first element and output each
+    | element in the list.
+    /declare li listiterator
+    /vardata li l.First
+
+    /while (!${li.IsEnd}) {
+        /echo ${li.Value}
+        /if (${li.Advance}) {
+            /echo 'Iterator advanced to next element.'
+        } else {
+            /echo 'Iterator not advanced. IsEnd: ${li.IsEnd}.'
+            /endmacro
+        }
+    }
+
+    | Test Reset and do it again.
+    /echo 'Testing Reset.'
+
+    /if (${li.Reset}) {
+        /echo 'Iterator Reset.'
+    } else {
+        /echo 'Iterator could not be reset. IsEnd: ${li.IsEnd}.'
+    }
+
+    /while (!${li.IsEnd}) {
+        /echo ${li.Value}
+        /if (${li.Advance}) {
+            /echo 'Iterator advanced to next element.'
+        } else {
+            /echo 'Iterator not advanced. IsEnd: ${li.IsEnd}.'
+            /endmacro
+        }
+    }
+
+    /echo 'Calling Find[Three] on the list.'
+
+    | Acquire an iterator using Find to Three
+    /vardata li l.Find[Three]
+
+    /echo 'After Find[Three]: IsEnd: ${li.IsEnd}.'
+
+    /while (!${li.IsEnd}) {
+        /echo ${li.Value}
+        /if (${li.Advance}) {
+            /echo 'Iterator advanced to next element.'
+        } else {
+            /echo 'Iterator not advanced. IsEnd: ${li.IsEnd}.'
+            /endmacro
+        }
+    }
+
+    /echo 'Calling Find[Z] on the list.'
+
+    | Acquire an iterator using Find to Z.
+    /vardata li l.Find[Z]
+
+    /if (${li.IsEnd}) {
+        /echo 'IsEnd for Find[Z]: ${li.IsEnd}.'
+    } else {
+        /echo 'IsEnd is FALSE for Find[Z].'
+        /endmacro
+    }
+
+    /echo 'Ending List Iterator Test'
+    
+    /return
 ```
 ## Notes
 * If `Advance` returns False, `IsEnd` will be True.
