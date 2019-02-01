@@ -127,4 +127,4 @@ Sub MapIteratorTest
 ```
 ## Notes
 * If `Advance` returns False, `IsEnd` will be True.
-* If `IsEnd` is True, then `Value` is undefined.
+* If `IsEnd` is True, then both `Value` and `Key `are undefined.
