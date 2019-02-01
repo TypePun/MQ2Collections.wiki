@@ -1,141 +1,27 @@
 # SetIterator
-A setiterator implements a forward iterator over the [set](https://github.com/TypePun/MQ2Collections/wiki/Set:-a-collection-of-unique,-unordered-values) type.
+A setiterator implements a forward [iterator](https://en.wikipedia.org/wiki/Iterator) over the [set](https://github.com/TypePun/MQ2Collections/wiki/Set:-a-collection-of-unique,-unordered-values) type. A forward iterator is an iterator that can only be incremented. Invoking `Advance` on the iterator will position the iterator on the next element with a value lexicographically greater than the current element. If there is no next element, the iterator will be positioned on the end of the set and `IsEnd` will be true.
 ***
 
-## Declaring a set
-`/declare s set`
+## Declaring a setiterator
+`/declare si setiterator`
 
-The type name is case sensitive. That is, `set` will work, but `Set`, `SET` or any other permutation will not create the type.
+The type name is case sensitive. That is, `setiterator` will work, but `SetIterator`, `SETITERATOR` or any other permutation will not create the type.
+
+## Acquiring a setiterator
+setiterators are reference types and are initialized by invoking either the `First` or `Find` methods on a set.
 
 ## Methods
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
-Count | None | Integer | Number of items added to the set.
-Clear | None | Bool | Removes all items from the set.
-Contains | String | Bool | True is returned if the item is in the set.
-Add | String | Bool | True is returned if the item was added to the set.
-Remove | String | Bool | True is returned if the item was removed from the set.
-First | None | SetIterator | A SetIterator is returned on the set where the current element under the iterator is the first element in the set if the set has elements or an empty iterator if the set is empty.
-Find | String | SetIterator | A SetIterator is returned on the set where the current element under the iterator is the item if the item is in the set and an empty iterator if it is not.
+Reset | None | Bool | Positions the iterator to the start of the set. True is always returned.
+Advance | None | Bool | The iterator is moved to the next item in the set, if one exists. True is returned if the iterator was advanced and False otherwise.
+IsEnd | None | Bool | True if the iterator is at the end of the set.
+Value | None | String | Returns the element of the set under the iterator.
 
 ## Example usage
 ```
-Sub SetTest
-    /declare s set
 
-    /echo 'Starting Set Test'
-    /echo 'Count of entries in Set: ${s.Count}'
-
-    | Add entries to the set.
-    /echo 'Adding items to the set.
-
-    /if (!${s.Add[A]}) {
-        /echo 'Set Add of A failed.'
-        /endmacro
-    }
-    /if (!${s.Add[B]}) {
-        /echo 'Set Add of B failed.'
-        /endmacro
-    }
-    /if (!${s.Add[C]}) {
-        /echo 'Set Add of C failed.'    
-        /endmacro
-    }
-    /if (!${s.Add[D]}) {
-        /echo 'Set Add of D failed.'
-        /endmacro
-    }
-    /if (!${s.Add[E]}) {
-        /echo 'Set Add of E failed.'    
-        /endmacro
-    }
-
-    /declare count int
-    /varset count ${s.Count}
-    /if (${count} != 5) {
-        /echo 'Set count is: ${count} and should be 5.'
-        /endmacro
-    }
-
-    | Now remove A and E.
-    /if (!${s.Remove[A]}) {
-        /echo 'Remove of A failed.'
-        /endmacro
-    }
-    /if (!${s.Remove[E]}) {
-        /echo 'Remove of E failed.'
-        /endmacro
-    }
-    
-    /varset count ${s.Count}
-    /if (${count} != 3) {
-        /echo 'Set count is: ${count} and should be 3.'
-        /endmacro
-    }
-
-    | Verify that the set contains B, C and D.
-    /if (${s.Contains[B]}) {
-        /echo 'Set Contains B.'
-    } else {
-        /echo 'Set does not contain B.'
-        /endmacro
-    }
-    /if (${s.Contains[C]}) {
-        /echo 'Set Contains C.'
-    } else {
-        /echo 'Set does not contain C.'
-        /endmacro
-    }
-    /if (${s.Contains[D]}) {
-        /echo 'Set Contains D.'
-    } else {
-        /echo 'Set does not contain D.'
-        /endmacro
-    }
-
-    | And verify it does NOT contain A and E.
-    /if (${s.Contains[A]}) {
-        /echo 'Set should not contain A!'
-        /endmacro
-    } else {
-        /echo 'Set does not contain A.'
-    }
-    /if (${s.Contains[E]}) {
-        /echo 'Set should not contain E!'
-        /endmacro
-    } else {
-        /echo 'Set does not contain E.'
-    }
-
-    | Try and Add an element more than once.    
-    /if (!${s.Add[B]}) {
-        /echo 'Set Add of B failed.'
-        /endmacro
-    }
-
-    | Adding the same item should not modify the set.
-    /varset count ${s.Count}
-    /if (${count} != 3) {
-        /echo 'Set count is: ${count} and should be 3.'
-        /endmacro
-    }
-    
-    | Clear the set. The count should be zero and it
-    | should not contain any elements.
-    /echo 'Set Clear: ${s.Clear}.'
-    /echo 'Set Count: ${s.Count}.'
-    
-    | And verify it does NOT contain B.
-    /if (${s.Contains[B]}) {
-        /echo 'Set should not contain B!'
-        /endmacro
-    } else {
-        /echo 'Set does not contain B.'
-    }
-    
-    /echo 'Ending Set Test'
-    
-    /return
 ```
 ## Notes
-None.
+* If `Advance` returns False, `IsEnd` will be True.
+* If `IsEnd` is True, then `Value` is undefined.
