@@ -1,6 +1,7 @@
 # Set
-A [set](https://en.wikipedia.org/wiki/Set_(abstract_data_type)) is a collection of unordered values. In practice, the values in this set are ordered lexicographically.
+A [set](https://en.wikipedia.org/wiki/Set_(abstract_data_type)) is a collection of unordered unique values. In practice, the values in this set are ordered lexicographically.
 
+Adding an item that is already in a set does not alter the set.
 ***
 
 ## Declaring a set
