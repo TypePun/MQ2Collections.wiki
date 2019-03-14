@@ -12,7 +12,7 @@ The type name is case sensitive. That is, `list` will work, but `List`, `LIST` o
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
 Count | None | Integer | Number of items in the list.
-Clear | None | Bool | Always returns true.
+Clear | None | Bool | Removes all elements from the list. Always returns true.
 Contains | String | Bool | True if at least one instance of string is contained in the list and false otherwise.
 Splice | None | List | Returns a copy of the original list.
 Splice | Integer | List | Returns a copy of the original list from the indicated position to the end of the list.
