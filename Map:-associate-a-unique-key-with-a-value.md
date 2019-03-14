@@ -12,7 +12,7 @@ The type name is case sensitive. That is, `map` will work, but `Map`, `MAP` or a
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
 Count | None | Integer | Number of items added to the map.
-Clear | None | Bool | Removes all items from the map.
+Clear | None | Bool | Removes all items from the map. True is always returned.
 Contains | String | Bool | True is returned if the item is in the map.
 Add | String,String | Bool | True is returned if the item was added to the map. If the first string, called the 'key' is already in the map, the second string, called the 'value' will be replaced.
 Remove | String | Bool | True is returned if the 'key' matching string was removed from the map.
