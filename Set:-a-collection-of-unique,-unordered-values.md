@@ -13,7 +13,7 @@ The type name is case sensitive. That is, `set` will work, but `Set`, `SET` or a
 Name | Arguments | Returns | Comments
 --- | --- | --- | ---
 Count | None | Integer | Number of items added to the set.
-Clear | None | Bool | Removes all items from the set.
+Clear | None | Bool | Removes all items from the set. True is always returned.
 Contains | String | Bool | True is returned if the item is in the set.
 Add | String | Bool | True is returned if the item was added to the set.
 Remove | String | Bool | True is returned if the item was removed from the set.
