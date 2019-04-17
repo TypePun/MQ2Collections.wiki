@@ -15,7 +15,7 @@ Name | Arguments | Returns | Comments
 Count | None | Integer | Number of items added to the set.
 Clear | None | Bool | Removes all items from the set. True is always returned.
 Contains | String | Bool | True is returned if the item is in the set.
-Add | String | Bool | True is returned if the item was added to the set.
+Add | _Sequence_ | Bool | True is returned if the item(s) were added to the set.
 Remove | String | Bool | True is returned if the item was removed from the set.
 First | None | SetIterator | A SetIterator is returned on the set where the current element under the iterator is the first element in the set if the set has elements or an empty iterator if the set is empty.
 Find | String | SetIterator | A SetIterator is returned on the set where the current element under the iterator is the item if the item is in the set and an empty iterator if it is not.
@@ -39,16 +39,8 @@ Sub SetTest
         /echo 'Set Add of B failed.'
         /endmacro
     }
-    /if (!${s.Add[C]}) {
-        /echo 'Set Add of C failed.'    
-        /endmacro
-    }
-    /if (!${s.Add[D]}) {
-        /echo 'Set Add of D failed.'
-        /endmacro
-    }
-    /if (!${s.Add[E]}) {
-        /echo 'Set Add of E failed.'    
+    /if (!${s.Add[C,D,E]}) {
+        /echo 'Set Add of C,D,E failed.'    
         /endmacro
     }
 
