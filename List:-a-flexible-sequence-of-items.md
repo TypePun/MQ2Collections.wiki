@@ -31,6 +31,7 @@ Find | String | ListIterator | A ListIterator is returned on the list where the 
 Head | None | String | Remove and return the current item described at position 0 in the list. False is returned if the list is empty.
 Tail | None | String | Remove and return the current item described by position `Count` -1 in the list. False is returned if the list is empty.
 CountOf | String | Integer | Return a count of the number of times string occurs in the list.
+Delimiter | String | String | Sets the delimiter used to separate items in Insert and Append method calls. The previous delimiter is returned.
 
 ## Example usage
 ```
