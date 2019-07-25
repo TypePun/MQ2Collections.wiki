@@ -1,6 +1,11 @@
 # List
 A [list, or linked list](https://en.wikipedia.org/wiki/Linked_list) is a sequence of items in which it is possible to remove items from the ends or from arbitrary positions by index. The 'front' of the list is called the `Head` and the 'rear' the `Tail`. `Item`s in the list may be indexed by ordinal position, with zero indicating the first item. The last item is indexed as the `Count` - 1th item. That is, items in the list have ordinals in the range [0 .. `Count`-1].
 
+The `Append` and `Insert` methods take _sequences_ of items. For information about supplying sequences and string see: [Strings, Sequences and Delimiters](https://github.com/TypePun/MQ2Collections/wiki/Strings,-Sequences-and-Delimiters).
+
+Regardless of the `Delimiter`, the arguments to the `Splice`, and `Replace` methods **must** be separated by a _comma_ (,) character. For the `Insert` method, the insertion position and the _Sequence_ must also be separated by a comma. The items in the insertion sequence must be separated by the `Delimiter`.
+
+If the arguments to `Replace` contain commas, the strings must be quoted. If the strings contain any quotation characters, the quotation characters must be escaped.
 ***
 
 ## Declaring a list
