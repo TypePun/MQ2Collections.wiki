@@ -17,6 +17,7 @@ Reset | None | Bool | Positions the iterator to the start of the list. True is a
 Advance | None | Bool | The iterator is moved to the next item in the list, if one exists. True is returned if the iterator was advanced and False otherwise.
 IsEnd | None | Bool | True if the iterator is at the end of the list.
 Value | None | String | Returns the element of the list under the iterator.
+Clone | None | listiterator | Returns a copy of the current list iterator. A copy has independent life and initially is over the same element as the source iterator.
 
 ## Example usage
 ```
