@@ -6,6 +6,8 @@ The `Append` and `Insert` methods take _sequences_ of items. For information abo
 Regardless of the `Delimiter`, the arguments to the `Splice`, and `Replace` methods **must** be separated by a _comma_ (,) character. For the `Insert` method, the insertion position and the _Sequence_ must also be separated by a comma. The items in the insertion sequence must be separated by the `Delimiter`.
 
 If the arguments to `Replace` contain commas, the strings must be quoted. If the strings contain any quotation characters, the quotation characters must be escaped.
+
+`First` and `Find` return iterators that are owned by the list. Multiple calls to `First` and/or `Find` will each return a new iterator that invalidates the previous iterator. If you want to maintain multiple iterators over a list you must call the `Clone` method on the returned iterator. See: [listiterator, Clone method], for details.(https://github.com/TypePun/MQ2Collections/wiki/ListIterator:-a-forward-iterator-over-lists)
 ***
 
 ## Declaring a list
