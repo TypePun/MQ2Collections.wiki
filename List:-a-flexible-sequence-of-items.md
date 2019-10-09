@@ -7,7 +7,7 @@ Regardless of the `Delimiter`, the arguments to the `Splice`, and `Replace` meth
 
 If the arguments to `Replace` contain commas, the strings must be quoted. If the strings contain any quotation characters, the quotation characters must be escaped.
 
-`First` and `Find` return iterators that are owned by the list. Multiple calls to `First` and/or `Find` will each return a new iterator that invalidates the previous iterator. If you want to maintain multiple iterators over a list you must call the `Clone` method on the returned iterator. See: [listiterator, Clone method], for details.(https://github.com/TypePun/MQ2Collections/wiki/ListIterator:-a-forward-iterator-over-lists)
+`First` and `Find` return iterators that are owned by the list. Multiple calls to `First` and/or `Find` will each return a new iterator that invalidates the previous iterator. If you want to maintain multiple iterators over a list you must call the `Clone` method on the returned iterator. See: [listiterator, Clone method,](https://github.com/TypePun/MQ2Collections/wiki/ListIterator:-a-forward-iterator-over-lists) for details.
 ***
 
 ## Declaring a list
