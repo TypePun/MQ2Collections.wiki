@@ -19,9 +19,9 @@ Name | Arguments | Returns | Comments
 Count | None | Integer | Number of items in the list.
 Clear | None | Bool | Removes all elements from the list. Always returns true.
 Contains | String | Bool | True if at least one instance of string is contained in the list and false otherwise.
-Splice | None | List | Returns a copy of the original list.
-Splice | Integer | List | Returns a copy of the original list from the indicated position to the end of the list.
-Splice | Integer,Integer | List | Returns a copy of the original list from the position specified by the first argument for an indicated number of elements.
+Splice | None | list | Returns a copy of the original list.
+Splice | Integer | list | Returns a copy of the original list from the indicated position to the end of the list.
+Splice | Integer,Integer | list | Returns a copy of the original list from the position specified by the first argument for an indicated number of elements.
 Index | String | Integer | Returns the ordinal position of String in the List or -1 if String can not be found.
 Item | Integer | String | Returns the string at the indicated position in the list.
 Insert | Integer,_Sequence_ | Bool | Insert a sequence of comma delimited strings into the source list before the ordinal indicated by Integer. True is returned if the sequence could be inserted and false otherwise.
@@ -31,8 +31,8 @@ Append | _Sequence_ | True | Insert a sequence of comma delimited strings onto t
 Remove | String | Integer | Remove string from the input list. Return a count of how many times the item was removed.
 Erase |Integer | Bool | Remove an item from the input list by position. Return true if the item was removed or false if not.
 Replace | String,String | Integer | Replaces the first string with the second string in the input list. A count of the number of times the replacement was performed is returned.
-First | None | ListIterator | A ListIterator is returned on the list where the current element under the iterator is the `Head` of the list if the list has elements or an empty iterator if the list is empty.
-Find | String | ListIterator | A ListIterator is returned on the list where the current element under the iterator is the first item with a value equal to string if string is in the list and an empty iterator if it is not.
+First | None | listiterator | A `listlterator` is returned on the list where the current element under the iterator is the `Head` of the list if the list has elements or an empty iterator if the list is empty.
+Find | String | listiterator | A `listiterator` is returned on the list where the current element under the iterator is the first item with a value equal to string if string is in the list and an empty iterator if it is not.
 Head | None | String | Remove and return the current item described at position 0 in the list. False is returned if the list is empty.
 Tail | None | String | Remove and return the current item described by position `Count` -1 in the list. False is returned if the list is empty.
 CountOf | String | Integer | Return a count of the number of times string occurs in the list.
