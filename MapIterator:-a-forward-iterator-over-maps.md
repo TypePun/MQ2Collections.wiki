@@ -18,6 +18,7 @@ Advance | None | Bool | The iterator is moved to the next item in the map, if on
 IsEnd | None | Bool | True if the iterator is at the end of the map.
 Value | None | String | Returns the element of the map under the iterator.
 Key | None | String | Returns the unique key for the element of the map under the iterator.
+Clone | None | mapiterator | Returns a copy of the current mapiterator. A copy has independent life and initially is over the same element as the source iterator.
 
 ## Example usage
 ```
