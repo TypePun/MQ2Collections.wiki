@@ -2,6 +2,8 @@
 A [set](https://en.wikipedia.org/wiki/Set_(abstract_data_type)) is a collection of unordered unique values. In practice, the values in this set are ordered lexicographically.
 
 Adding an item that is already in a set does not alter the set.
+
+`First` and `Find` return iterators that are owned by the set. Multiple calls to `First` and/or `Find` will each return a new iterator that invalidates the previous iterator. If you want to maintain multiple iterators over a set you must call the `Clone` method on the returned iterator. See: [setiterator, Clone method,](https://github.com/TypePun/MQ2Collections/wiki/SetIterator:-a-forward-iterator-over-sets) for details.
 ***
 
 ## Declaring a set
@@ -17,8 +19,8 @@ Clear | None | Bool | Removes all items from the set. True is always returned.
 Contains | String | Bool | True is returned if the item is in the set.
 Add | _Sequence_ | Bool | True is returned if the item(s) were added to the set.
 Remove | String | Bool | True is returned if the item was removed from the set.
-First | None | SetIterator | A SetIterator is returned on the set where the current element under the iterator is the first element in the set if the set has elements or an empty iterator if the set is empty.
-Find | String | SetIterator | A SetIterator is returned on the set where the current element under the iterator is the item if the item is in the set and an empty iterator if it is not.
+First | None | setiterator| A `setiterator` is returned on the set where the current element under the iterator is the first element in the set if the set has elements or an empty iterator if the set is empty.
+Find | String | setiterator | A `setiterator` is returned on the set where the current element under the iterator is the item if the item is in the set and an empty iterator if it is not.
 
 ## Example usage
 ```
