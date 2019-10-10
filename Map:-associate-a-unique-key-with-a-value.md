@@ -1,6 +1,7 @@
 # Map
 A [map](https://en.wikipedia.org/wiki/Associative_array) is a collection of keys, each of which is associated with a value. Maps are also called dictionaries or associative arrays. The keys in a map must be unique. The values may be any arbitrary string.
 
+`First` and `Find` return iterators that are owned by the map. Multiple calls to `First` and/or `Find` will each return a new iterator that invalidates the previous iterator. If you want to maintain multiple iterators over a map you must call the `Clone` method on the returned iterator. See: [mapiterator, Clone method](https://github.com/TypePun/MQ2Collections/wiki/MapIterator:-a-forward-iterator-over-maps), for details
 ***
 
 ## Declaring a map
@@ -16,8 +17,8 @@ Clear | None | Bool | Removes all items from the map. True is always returned.
 Contains | String | Bool | True is returned if the item is in the map.
 Add | String,String | Bool | True is returned if the item was added to the map. If the first string, called the 'key' is already in the map, the second string, called the 'value' will be replaced.
 Remove | String | Bool | True is returned if the 'key' matching string was removed from the map.
-First | None | MapIterator | A MapIterator is returned on the map where the current element under the iterator is the first element in the map if the map has elements or an empty iterator if the map is empty.
-Find | String | MapIterator | A MapIterator is returned on the map where the current element under the iterator is the item if the item is in the map and an empty iterator if it is not.
+First | None | mapiterator | A `mapiterator` is returned on the map where the current element under the iterator is the first element in the map if the map has elements or an empty iterator if the map is empty.
+Find | String | mapiterator| A `mapiterator` is returned on the map where the current element under the iterator is the item if the item is in the map and an empty iterator if it is not.
 
 ## Example usage
 ```
